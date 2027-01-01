@@ -250,10 +250,57 @@ def publish_rentry(state, site, doc, platform):
     raise RuntimeError("rentry failed json=%s form=%s" % (str(j)[:100], (r2.text or "")[:100]))
 
 
-PLATFORMS = {"telegraph": publish_telegraph, "graphorg": publish_telegraph, "glanote": publish_glanote, "rentry": publish_rentry}
+def publish_dpaste(state, site, doc, platform):
+    md = to_markdown(doc)
+    r = requests.post("https://dpaste.com/api/v2/", data={"content": md, "expiry_days": "365", "syntax": "text"},
+                      headers=UA, timeout=30)
+    if r.status_code != 201:
+        raise RuntimeError("dpaste HTTP %s: %s" % (r.status_code, r.text[:160]))
+    u = (r.headers.get("location") or r.text or "").strip()
+    m = re.search(r"https://dpaste\.com/\S+", u)
+    if not m:
+        raise RuntimeError("dpaste no url: %s" % u[:120])
+    return m.group(0)
+
+
+def publish_envs(state, site, doc, platform):
+    md = to_markdown(doc)
+    r = requests.post("https://envs.sh", files={"file": ("nhpwr.txt", md.encode("utf-8"), "text/plain")},
+                      headers=UA, timeout=30)
+    u = (r.text or "").strip()
+    if r.status_code not in (200, 201) or not u.startswith("http"):
+        raise RuntimeError("envs HTTP %s: %s" % (r.status_code, u[:120]))
+    return u
+
+
+def publish_pasters(state, site, doc, platform):
+    md = to_markdown(doc)
+    r = requests.post("https://paste.rs/", data=md.encode("utf-8"),
+                      headers={**UA, "Content-Type": "text/plain"}, timeout=30)
+    u = (r.text or "").strip()
+    if r.status_code not in (200, 201) or not u.startswith("http"):
+        raise RuntimeError("paste.rs HTTP %s: %s" % (r.status_code, u[:120]))
+    return u
+
+
+def publish_cnet(state, site, doc, platform):
+    md = to_markdown(doc)
+    r = requests.post("https://paste.c-net.org/", data=md.encode("utf-8"),
+                      headers={**UA, "Content-Type": "text/plain"}, timeout=30)
+    u = (r.text or "").strip()
+    if r.status_code not in (200, 201) or not u.startswith("http"):
+        raise RuntimeError("c-net HTTP %s: %s" % (r.status_code, u[:120]))
+    return u
+
+
+PLATFORMS = {
+    "telegraph": publish_telegraph, "graphorg": publish_telegraph,
+    "glanote": publish_glanote, "rentry": publish_rentry,
+    "dpaste": publish_dpaste, "envs": publish_envs, "pasters": publish_pasters, "cnet": publish_cnet,
+}
 # 每轮各平台批量（telegraph/graphorg 为主体；glanote/rentry 受频率限制小批慢跑）
-ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5}
-COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 0, "graphorg": 0}
+ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5, "dpaste": 8, "envs": 8, "pasters": 8, "cnet": 8}
+COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 60, "graphorg": 60, "dpaste": 300, "envs": 300, "pasters": 300, "cnet": 300}
 
 
 def main():
