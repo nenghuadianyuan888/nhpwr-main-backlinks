@@ -252,13 +252,14 @@ def publish_rentry(state, site, doc, platform):
 
 PLATFORMS = {"telegraph": publish_telegraph, "graphorg": publish_telegraph, "glanote": publish_glanote, "rentry": publish_rentry}
 # 每轮各平台批量（telegraph/graphorg 为主体；glanote/rentry 受频率限制小批慢跑）
-ROUND = {"telegraph": 24, "graphorg": 24, "glanote": 1, "rentry": 2}
+ROUND = {"telegraph": 40, "graphorg": 40, "glanote": 5, "rentry": 5}
 COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 0, "graphorg": 0}
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--target", type=int, default=10000, help="累计发布页数目标")
+    ap.add_argument("--target", type=int, default=10000, help="每个平台的发布页数目标（per-platform）")
+    ap.add_argument("--per-platform", action="store_true", default=True, help="按平台独立目标（默认开启）")
     ap.add_argument("--budget-min", type=int, default=320, help="本次运行时间预算（分钟）")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--max-batches", type=int, default=0, help="调试用：最多跑多少轮（0=按预算/目标）")
@@ -275,7 +276,7 @@ def main():
     def count_platform(p):
         return sum(1 for x in published if x.get("platform") == p)
 
-    log("start site=main pool=%d published=%d target=%d budget=%dm" % (len(pool), len(published), args.target, args.budget_min))
+    log("start site=main pool=%d published=%d per_platform_target=%d budget=%dm" % (len(pool), len(published), args.target, args.budget_min))
 
     if args.dry_run:
         doc = build_doc(site, pool[0], rnd)
@@ -288,20 +289,23 @@ def main():
     batches = 0
     done_keys = {(x.get("platform"), x.get("kw")) for x in published}
 
-    while time.time() < deadline and len(published) < args.target:
+    def plat_count(p):
+        return sum(1 for x in published if x.get("platform") == p)
+
+    while time.time() < deadline and any(plat_count(p) < args.target for p in PLATFORMS):
         if args.max_batches and batches >= args.max_batches:
             break
         batches += 1
         progress = False
 
-        # 计算各平台本轮任务（独立游标跳过已发布条目）
+        # 计算各平台本轮任务（独立游标跳过已发布条目；每个平台各自目标 args.target）
         jobs = {}
         for p, fn in PLATFORMS.items():
             if time.time() < next_ok[p]:
                 continue
-            want = ROUND[p]
-            if len(published) >= args.target:
-                break
+            if plat_count(p) >= args.target:
+                continue
+            want = min(ROUND[p], args.target - plat_count(p))
             todo = []
             idx = cursor[p]
             while idx < len(pool) and len(todo) < want:
@@ -354,8 +358,8 @@ def main():
             workers = args.workers if p in ("telegraph", "graphorg") else 1
             with cf.ThreadPoolExecutor(max_workers=workers) as ex:
                 list(ex.map(lambda it: do_one(p, it), todo))
-            log("platform=%s round done, total_published=%d" % (p, len(published)))
-            if time.time() >= deadline or len(published) >= args.target:
+            log("platform=%s round done, platform_count=%d total_published=%d" % (p, plat_count(p), len(published)))
+            if time.time() >= deadline:
                 break
 
         if not progress:
@@ -365,7 +369,7 @@ def main():
     by_p = {}
     for x in published:
         by_p[x.get("platform")] = by_p.get(x.get("platform"), 0) + 1
-    log("finished total=%d by_platform=%s batches=%d" % (len(published), by_p, batches))
+    log("finished total=%d by_platform=%s batches=%d reached=%s" % (len(published), by_p, batches, {p: plat_count(p) >= args.target for p in PLATFORMS}))
     return 0
 
 

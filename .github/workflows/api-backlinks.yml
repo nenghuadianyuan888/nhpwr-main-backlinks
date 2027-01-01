@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "累计发布页数目标"
+        description: "每个平台各自的发布页数目标（telegraph/graphorg/glanote/rentry 各 10000）"
         required: false
         default: "10000"
       budget_min:
