@@ -32809,6 +32809,406 @@
    "title": "5G基站长距离供电系统：1km AAU 供电的供电距离怎么定",
    "at": "2027-01-01T18:08:51+08:00",
    "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/zW7D3yMK.txt",
+   "kw": "可调脉冲电源：选型与技术要点",
+   "title": "可调脉冲电源：选型与技术要点",
+   "at": "2027-01-01T18:08:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/ZJQsWrpu.txt",
+   "kw": "充电桩电压衰减严重，10公里线路继续加大线径还是上交流升压远供",
+   "title": "充电桩电压衰减严重，10公里线路继续加大线径还是上交流升压远供",
+   "at": "2027-01-01T18:08:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/4I9TN9E5.txt",
+   "kw": "25V4000A大功率直流电源24V100KW工业电解水处理电加热稳压电源选型指南",
+   "title": "25V4000A大功率直流电源24V100KW工业电解水处理电加热稳压电源选型指南",
+   "at": "2027-01-01T18:08:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/hoAykACJ.txt",
+   "kw": "军工测试工业脉冲电源 0-400V 30A 低纹波可调",
+   "title": "军工测试工业脉冲电源 0-400V 30A 低纹波可调",
+   "at": "2027-01-01T18:08:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/Xq430Fi2.txt",
+   "kw": "大电流铝箔化成整流电源：选型与技术要点",
+   "title": "大电流铝箔化成整流电源：选型与技术要点",
+   "at": "2027-01-01T18:08:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/4wZYFSW6.txt",
+   "kw": "氯碱电解脉冲电源 0-150V 0-20A 程控可编程可调",
+   "title": "氯碱电解脉冲电源 0-150V 0-20A 程控可编程可调",
+   "at": "2027-01-01T18:08:54+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/TaaBLd1U.txt",
+   "kw": "6V 1500A 硬铬电镀微秒级双脉冲电源",
+   "title": "6V 1500A 硬铬电镀微秒级双脉冲电源",
+   "at": "2027-01-01T18:08:54+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/4aewqOxZ.txt",
+   "kw": "离子注入专用单脉冲电源 30kV/0-1A 负载自适应",
+   "title": "离子注入专用单脉冲电源 30kV/0-1A 负载自适应",
+   "at": "2027-01-01T18:08:54+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/HVz5c",
+   "kw": "Wastewater Treatment Pulse Power Supply (Electrocoagulation)",
+   "title": "Wastewater Treatment Pulse Power Supply (Electrocoagulation)",
+   "at": "2027-01-01T18:08:56+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/f8sDD",
+   "kw": "有色金属电解精炼专用脉冲电镀电源 36V/8000A 多段程序",
+   "title": "有色金属电解精炼专用脉冲电镀电源 36V/8000A 多段程序",
+   "at": "2027-01-01T18:08:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/K46WY",
+   "kw": "微弧氧化脉冲电源 精密齿轮表面处理 一键启动操作 成套柜",
+   "title": "微弧氧化脉冲电源 精密齿轮表面处理 一键启动操作 成套柜",
+   "at": "2027-01-01T18:09:03+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/eulOQ",
+   "kw": "双极性微弧氧化电源 铝制扬声器外壳表面处理 三段程序脉冲 成套柜",
+   "title": "双极性微弧氧化电源 铝制扬声器外壳表面处理 三段程序脉冲 成套柜",
+   "at": "2027-01-01T18:09:08+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/uhezesumut",
+   "kw": "5kV 1A 电容充电远程控制高压脉冲电源",
+   "title": "5kV 1A 电容充电远程控制高压脉冲电源",
+   "at": "2027-01-01T18:09:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/iyebeveyuk",
+   "kw": "80V高纯金属电解提纯脉冲电源用于杂质含量降低",
+   "title": "80V高纯金属电解提纯脉冲电源用于杂质含量降低",
+   "at": "2027-01-01T18:09:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/igaqinaraw",
+   "kw": "PCB电镀脉冲电源冷却方式：冷却方式怎么选",
+   "title": "PCB电镀脉冲电源冷却方式：冷却方式怎么选",
+   "at": "2027-01-01T18:09:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/otilemefib",
+   "kw": "微弧氧化成套电源 铝合金型材氧化线 一键启动操作 成套柜",
+   "title": "微弧氧化成套电源 铝合金型材氧化线 一键启动操作 成套柜",
+   "at": "2027-01-01T18:09:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/memuhepemu",
+   "kw": "直流远程供电系统的日常维护与寿命管理",
+   "title": "直流远程供电系统的日常维护与寿命管理",
+   "at": "2027-01-01T18:09:10+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/povoreluqe",
+   "kw": "/list-tljcnbdy.html",
+   "title": "/list-tljcnbdy.html",
+   "at": "2027-01-01T18:09:10+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/ayopuzanaz",
+   "kw": "80V/200A程控直流开关电源选型指南",
+   "title": "80V/200A程控直流开关电源选型指南",
+   "at": "2027-01-01T18:09:10+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/lozeninele",
+   "kw": "等离子电解氧化电源 铝合金型材氧化线 放电回路优化 成套柜",
+   "title": "等离子电解氧化电源 铝合金型材氧化线 放电回路优化 成套柜",
+   "at": "2027-01-01T18:09:10+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/D63BSWC8Y",
+   "kw": "智能微弧氧化电源 镁合金笔记本外壳表面处理 三段程序脉冲 成套柜",
+   "title": "智能微弧氧化电源 镁合金笔记本外壳表面处理 三段程序脉冲 成套柜",
+   "at": "2027-01-01T18:09:12+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/7QQQQXTGU",
+   "kw": "微弧氧化电解电源 铝合金门窗表面处理 故障自诊断 成套柜",
+   "title": "微弧氧化电解电源 铝合金门窗表面处理 故障自诊断 成套柜",
+   "at": "2027-01-01T18:09:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/4TQB5CV38",
+   "kw": "大功率微弧氧化电源 铝制散热器表面处理 RS485远程通讯 成套柜",
+   "title": "大功率微弧氧化电源 铝制散热器表面处理 RS485远程通讯 成套柜",
+   "at": "2027-01-01T18:09:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/3B3NTYJGM",
+   "kw": "脉冲磁场稳流稳压双闭环单脉冲电源 0-2000V 15A",
+   "title": "脉冲磁场稳流稳压双闭环单脉冲电源 0-2000V 15A",
+   "at": "2027-01-01T18:09:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/B3GK5RFMF",
+   "kw": "双极性微弧氧化电源 铝艺护栏表面处理 恒流恒压恒功率 成套柜",
+   "title": "双极性微弧氧化电源 铝艺护栏表面处理 恒流恒压恒功率 成套柜",
+   "at": "2027-01-01T18:09:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/BLSWX7GM9",
+   "kw": "大功率微弧氧化电源 3C金属外壳表面处理 故障自诊断 成套柜",
+   "title": "大功率微弧氧化电源 3C金属外壳表面处理 故障自诊断 成套柜",
+   "at": "2027-01-01T18:09:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/8X4FT883K",
+   "kw": "Automotive Electrical Test Power - Solutions & Projects | Nenghua",
+   "title": "Automotive Electrical Test Power - Solutions & Projects | Ne",
+   "at": "2027-01-01T18:09:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/5VVEQGH8Y",
+   "kw": "微弧氧化成套电源 铝艺护栏表面处理 正负脉冲独立可调 成套柜",
+   "title": "微弧氧化成套电源 铝艺护栏表面处理 正负脉冲独立可调 成套柜",
+   "at": "2027-01-01T18:09:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/UgF5Zu38.txt",
+   "kw": "智能微弧氧化电源 纺织机械导辊表面处理 模块化并联扩容 成套柜",
+   "title": "智能微弧氧化电源 纺织机械导辊表面处理 模块化并联扩容 成套柜",
+   "at": "2027-01-01T18:09:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/ECVdSXC4.txt",
+   "kw": "350V20A大功率电子产品老化测试电源应用场景与方案",
+   "title": "350V20A大功率电子产品老化测试电源应用场景与方案",
+   "at": "2027-01-01T18:09:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/Up4qoBbv.txt",
+   "kw": "微弧氧化用低纹波脉冲电源 0-150V 20A",
+   "title": "微弧氧化用低纹波脉冲电源 0-150V 20A",
+   "at": "2027-01-01T18:09:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/p90IeQJM.txt",
+   "kw": "微弧氧化脉冲电源 铝板连续氧化线 模块化并联扩容 成套柜",
+   "title": "微弧氧化脉冲电源 铝板连续氧化线 模块化并联扩容 成套柜",
+   "at": "2027-01-01T18:09:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/NXshTepV.txt",
+   "kw": "28V外部自行火炮训练电源参数：扩容时机怎么判断",
+   "title": "28V外部自行火炮训练电源参数：扩容时机怎么判断",
+   "at": "2027-01-01T18:09:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/SQWD170y.txt",
+   "kw": "硬铬电镀双脉冲电源 0-12V 8000A 远程控制可调",
+   "title": "硬铬电镀双脉冲电源 0-12V 8000A 远程控制可调",
+   "at": "2027-01-01T18:09:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/yPhBUq2j.txt",
+   "kw": "智能微弧氧化电源 铝制阀门表面处理 过流过压过热保护 成套柜",
+   "title": "智能微弧氧化电源 铝制阀门表面处理 过流过压过热保护 成套柜",
+   "at": "2027-01-01T18:09:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/0Px4T68G.txt",
+   "kw": "双极性脉冲电源：脉冲波形与上升沿 | Nenghua Power",
+   "title": "双极性脉冲电源：脉冲波形与上升沿 | Nenghua Power",
+   "at": "2027-01-01T18:09:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/4Fbj3",
+   "kw": "线路压降过大造成道闸掉线，2公里远供改造前后对比",
+   "title": "线路压降过大造成道闸掉线，2公里远供改造前后对比",
+   "at": "2027-01-01T18:09:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/PBtnV",
+   "kw": "微弧氧化电源柜内凝露与腐蚀的原因与处理",
+   "title": "微弧氧化电源柜内凝露与腐蚀的原因与处理",
+   "at": "2027-01-01T18:09:21+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/GBu5w",
+   "kw": "真空镀膜专用智能脉冲电源 80V/1500A 恒功率",
+   "title": "真空镀膜专用智能脉冲电源 80V/1500A 恒功率",
+   "at": "2027-01-01T18:09:26+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/ciparixibo",
+   "kw": "微弧氧化成套电源 精密齿轮表面处理 占空比连续可调 成套柜",
+   "title": "微弧氧化成套电源 精密齿轮表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-01T18:09:31+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/ugeyanadab",
+   "kw": "通信基站远距离供电设备：4km 塔顶 RRU的供电距离怎么定",
+   "title": "通信基站远距离供电设备：4km 塔顶 RRU的供电距离怎么定",
+   "at": "2027-01-01T18:09:31+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/qebaxowubo",
+   "kw": "电絮凝用风冷散热脉冲电源 80V 1500A",
+   "title": "电絮凝用风冷散热脉冲电源 80V 1500A",
+   "at": "2027-01-01T18:09:31+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/izacowunox",
+   "kw": "金属回收专用脉冲电源 500V/0-10A 防腐蚀型",
+   "title": "金属回收专用脉冲电源 500V/0-10A 防腐蚀型",
+   "at": "2027-01-01T18:09:32+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/uzawupadey",
+   "kw": "微弧氧化成套电源 钛合金人工关节表面处理 故障自诊断 成套柜",
+   "title": "微弧氧化成套电源 钛合金人工关节表面处理 故障自诊断 成套柜",
+   "at": "2027-01-01T18:09:32+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/aregerakax",
+   "kw": "真空镀膜高频脉冲电源 200V 50A 快速上升沿可调",
+   "title": "真空镀膜高频脉冲电源 200V 50A 快速上升沿可调",
+   "at": "2027-01-01T18:09:32+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/ohozejiduk",
+   "kw": "电容充电用模块化单脉冲电源 100kV 0-0.05A",
+   "title": "电容充电用模块化单脉冲电源 100kV 0-0.05A",
+   "at": "2027-01-01T18:09:32+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "hastebin",
+   "url": "https://hastebin.dev/raw/omomimuxel",
+   "kw": "微弧氧化成套电源 铝艺护栏表面处理 恒功率节能输出 成套柜",
+   "title": "微弧氧化成套电源 铝艺护栏表面处理 恒功率节能输出 成套柜",
+   "at": "2027-01-01T18:09:33+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/H8BQVBHE7",
+   "kw": "程控脉冲电源 3000V 5A 多段程序 科研院所实验适用",
+   "title": "程控脉冲电源 3000V 5A 多段程序 科研院所实验适用",
+   "at": "2027-01-01T18:09:34+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/A9LX85RUB",
+   "kw": "模块化微弧氧化电源 自行车车架表面处理 高频IGBT逆变软开关 成套柜",
+   "title": "模块化微弧氧化电源 自行车车架表面处理 高频IGBT逆变软开关 成套柜",
+   "at": "2027-01-01T18:09:35+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/DE3SX5WWZ",
+   "kw": "微弧氧化专用电源 铝板连续氧化线 正负脉冲比1:1可调 成套柜",
+   "title": "微弧氧化专用电源 铝板连续氧化线 正负脉冲比1:1可调 成套柜",
+   "at": "2027-01-01T18:09:35+08:00",
+   "site": "main"
   }
  ],
  "platform_status": {
@@ -32824,7 +33224,7 @@
   },
   "glanote": {
    "ok": false,
-   "at": "2027-01-01T18:08:48+08:00",
+   "at": "2027-01-01T18:09:34+08:00",
    "err": "glanote HTTP 500: {\"error\":\"internal server error\"}"
   },
   "rentry": {
@@ -32834,15 +33234,15 @@
   },
   "dpaste": {
    "ok": true,
-   "at": "2027-01-01T18:08:51+08:00"
+   "at": "2027-01-01T18:09:35+08:00"
   },
   "envs": {
    "ok": true,
-   "at": "2027-01-01T18:08:30+08:00"
+   "at": "2027-01-01T18:09:16+08:00"
   },
   "pasters": {
    "ok": false,
-   "at": "2027-01-01T18:08:45+08:00",
+   "at": "2027-01-01T18:09:31+08:00",
    "err": "paste.rs HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>503 Service"
   },
   "cnet": {
@@ -32852,7 +33252,7 @@
   },
   "hastebin": {
    "ok": true,
-   "at": "2027-01-01T18:08:47+08:00"
+   "at": "2027-01-01T18:09:33+08:00"
   }
  },
  "pending": {
