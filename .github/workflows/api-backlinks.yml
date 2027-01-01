@@ -1,0 +1,84 @@
+name: API backlinks continuous publish (main)
+
+# 主站 www.nhpwr.cn 的持续 API 外链发布：每 30 分钟由 Actions 拉起，单次最长约 5.5 小时，
+# 累计达到目标 10000 页或全部条目在四平台发完后自动停止（脚本内部判断）。
+# 平台：telegra.ph / graph.org（主力）+ glanote.com / rentry.co（补充，受各自频率限制）。
+# 状态写入 _backlinks/logs/api_publish_state.json 并回写 main 分支，支持断点续跑。
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "累计发布页数目标"
+        required: false
+        default: "10000"
+      budget_min:
+        description: "单次运行时间预算（分钟，建议 ≤320）"
+        required: false
+        default: "300"
+      workers:
+        description: "telegraph/graph.org 并发线程数"
+        required: false
+        default: "6"
+      max_batches:
+        description: "调试用：最多轮数（0=按预算）"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: api-backlinks-main
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  api_publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install --quiet requests
+
+      - name: Publish continuously
+        env:
+          TARGET: ${{ github.event.inputs.target || '10000' }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '300' }}
+          WORKERS: ${{ github.event.inputs.workers || '6' }}
+          MAX_BATCHES: ${{ github.event.inputs.max_batches || '0' }}
+          GIT_COMMIT_STATE: "1"
+        run: |
+          set -o pipefail
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p _backlinks/logs
+          python3 _backlinks/api_publish.py --target "$TARGET" --budget-min "$BUDGET_MIN" --workers "$WORKERS" --max-batches "$MAX_BATCHES" 2>&1 | tee "_backlinks/logs/api_publish_$(date +%F_%H%M%S).log"
+
+      - name: Commit state back to main
+        if: always()
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _backlinks/logs/api_publish_state.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "seo(api-backlinks): $(date +%F) state" || true
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 3
+            done
+          fi
