@@ -2809,17 +2809,418 @@
    "title": "变频电源选型：带非线性负载的余量怎么留 | Nenghua Power",
    "at": "2027-01-01T11:21:43+08:00",
    "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/臭氧发生高压脉冲电源-20kV-0-02A-纳秒级可调-01-01-2",
+   "kw": "臭氧发生高压脉冲电源 20kV 0-0.2A 纳秒级可调",
+   "title": "臭氧发生高压脉冲电源 20kV 0-0.2A 纳秒级可调",
+   "at": "2027-01-01T11:21:43+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/IGBT微弧氧化电源-换热器管件表面处理-故障自诊断-成套柜-01-01-2",
+   "kw": "IGBT微弧氧化电源 换热器管件表面处理 故障自诊断 成套柜",
+   "title": "IGBT微弧氧化电源 换热器管件表面处理 故障自诊断 成套柜",
+   "at": "2027-01-01T11:21:43+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/等离子体清洗专用脉冲直流电源-250V20A-宽范围可调-01-01-2",
+   "kw": "等离子体清洗专用脉冲直流电源 250V/20A 宽范围可调",
+   "title": "等离子体清洗专用脉冲直流电源 250V/20A 宽范围可调",
+   "at": "2027-01-01T11:21:43+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/FNDLPGW5N",
+   "kw": "稳流稳压双闭环脉冲电源 250V/0-50A 适用电解加工",
+   "title": "稳流稳压双闭环脉冲电源 250V/0-50A 适用电解加工",
+   "at": "2027-01-01T11:21:57+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/3HUTVFK7A",
+   "kw": "Chargers - Models & Datasheets | Nenghua Power",
+   "title": "Chargers - Models & Datasheets | Nenghua Power",
+   "at": "2027-01-01T11:21:57+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/B4XA75ZKU",
+   "kw": "双极性微弧氧化电源 铝合金箱体表面处理 触摸屏PLC控制 成套柜",
+   "title": "双极性微弧氧化电源 铝合金箱体表面处理 触摸屏PLC控制 成套柜",
+   "at": "2027-01-01T11:21:57+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/4VRLKRRJU",
+   "kw": "电火花加工电解脉冲电源 600V 100A 恒压输出可调",
+   "title": "电火花加工电解脉冲电源 600V 100A 恒压输出可调",
+   "at": "2027-01-01T11:21:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/939ZDCL7F",
+   "kw": "高压直流电源多少钱：电网波动时怎么稳 | Nenghua Power",
+   "title": "高压直流电源多少钱：电网波动时怎么稳 | Nenghua Power",
+   "at": "2027-01-01T11:21:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/2557DSCXB",
+   "kw": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "title": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "at": "2027-01-01T11:21:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/EKPUQ7Y43",
+   "kw": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "title": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "at": "2027-01-01T11:21:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/4TYMKHQS3",
+   "kw": "微弧氧化脉冲电源 五金件表面处理 三段程序脉冲 成套柜",
+   "title": "微弧氧化脉冲电源 五金件表面处理 三段程序脉冲 成套柜",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/4sZtTeod.txt",
+   "kw": "稳流稳压双闭环脉冲电源 250V/0-50A 适用电解加工",
+   "title": "稳流稳压双闭环脉冲电源 250V/0-50A 适用电解加工",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/RsMYZ03f.txt",
+   "kw": "Chargers - Models & Datasheets | Nenghua Power",
+   "title": "Chargers - Models & Datasheets | Nenghua Power",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/QLarmrI9.txt",
+   "kw": "双极性微弧氧化电源 铝合金箱体表面处理 触摸屏PLC控制 成套柜",
+   "title": "双极性微弧氧化电源 铝合金箱体表面处理 触摸屏PLC控制 成套柜",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/9PZBuuTS.txt",
+   "kw": "电火花加工电解脉冲电源 600V 100A 恒压输出可调",
+   "title": "电火花加工电解脉冲电源 600V 100A 恒压输出可调",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/9HouzMa1.txt",
+   "kw": "高压直流电源多少钱：电网波动时怎么稳 | Nenghua Power",
+   "title": "高压直流电源多少钱：电网波动时怎么稳 | Nenghua Power",
+   "at": "2027-01-01T11:21:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/AYHW3vAO.txt",
+   "kw": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "title": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "at": "2027-01-01T11:22:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/N7fHppkr.txt",
+   "kw": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "title": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "at": "2027-01-01T11:22:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/QQF4fp27.txt",
+   "kw": "微弧氧化脉冲电源 五金件表面处理 三段程序脉冲 成套柜",
+   "title": "微弧氧化脉冲电源 五金件表面处理 三段程序脉冲 成套柜",
+   "at": "2027-01-01T11:22:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/nYj7h",
+   "kw": "大功率微弧氧化电源 精密齿轮表面处理 双极性快速换向 成套柜",
+   "title": "大功率微弧氧化电源 精密齿轮表面处理 双极性快速换向 成套柜",
+   "at": "2027-01-01T11:22:01+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/vfEcO",
+   "kw": "12V 0-800A 电泳涂装双极性脉冲电镀电源",
+   "title": "12V 0-800A 电泳涂装双极性脉冲电镀电源",
+   "at": "2027-01-01T11:22:03+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/g2X69",
+   "kw": "阳极氧化用低纹波高频脉冲电源 36V 1000A",
+   "title": "阳极氧化用低纹波高频脉冲电源 36V 1000A",
+   "at": "2027-01-01T11:22:05+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/jxY99",
+   "kw": "锌镍合金电镀脉冲电源改造方案：改造方案与投资测算",
+   "title": "锌镍合金电镀脉冲电源改造方案：改造方案与投资测算",
+   "at": "2027-01-01T11:22:07+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/ZHaSZ",
+   "kw": "电力专用逆变电源技术参数：并联运行要避开哪些坑",
+   "title": "电力专用逆变电源技术参数：并联运行要避开哪些坑",
+   "at": "2027-01-01T11:22:08+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/dFDQO",
+   "kw": "公路隧道远距离供电设备哪家好：洞口监控项目怎么评估制造与交付能力 | Nenghua Power",
+   "title": "公路隧道远距离供电设备哪家好：洞口监控项目怎么评估制造与交付能力 | Nenghua Power",
+   "at": "2027-01-01T11:22:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/DC-DC选型与技术要点-01-01",
+   "kw": "DC-DC：选型与技术要点",
+   "title": "DC-DC：选型与技术要点",
+   "at": "2027-01-01T11:26:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/逆变电源输入窗口与切换时间-01-01",
+   "kw": "逆变电源：输入窗口与切换时间",
+   "title": "逆变电源：输入窗口与切换时间",
+   "at": "2027-01-01T11:26:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/微弧氧化电源-汽车铝制零部件表面处理-高频IGBT逆变软开关-成套柜-01-01",
+   "kw": "微弧氧化电源 汽车铝制零部件表面处理 高频IGBT逆变软开关 成套柜",
+   "title": "微弧氧化电源 汽车铝制零部件表面处理 高频IGBT逆变软开关 成套柜",
+   "at": "2027-01-01T11:26:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/大功率微弧氧化电源-精密齿轮表面处理-双极性快速换向-成套柜-01-01",
+   "kw": "大功率微弧氧化电源 精密齿轮表面处理 双极性快速换向 成套柜",
+   "title": "大功率微弧氧化电源 精密齿轮表面处理 双极性快速换向 成套柜",
+   "at": "2027-01-01T11:26:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/电泳涂装脉冲电源-15V-0-10000A-高电压输出可调-01-01",
+   "kw": "电泳涂装脉冲电源 15V 0-10000A 高电压输出可调",
+   "title": "电泳涂装脉冲电源 15V 0-10000A 高电压输出可调",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/阳极氧化用低纹波高频脉冲电源-36V-1000A-01-01",
+   "kw": "阳极氧化用低纹波高频脉冲电源 36V 1000A",
+   "title": "阳极氧化用低纹波高频脉冲电源 36V 1000A",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/锌镍合金电镀脉冲电源改造方案改造方案与投资测算-01-01",
+   "kw": "锌镍合金电镀脉冲电源改造方案：改造方案与投资测算",
+   "title": "锌镍合金电镀脉冲电源改造方案：改造方案与投资测算",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/12V-0-800A-电泳涂装双极性脉冲电镀电源-01-01",
+   "kw": "12V 0-800A 电泳涂装双极性脉冲电镀电源",
+   "title": "12V 0-800A 电泳涂装双极性脉冲电镀电源",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/5V5000A大功率电缆导线温升测试直流电源应用场景与方案-01-01",
+   "kw": "5V/5000A大功率电缆导线温升测试直流电源应用场景与方案",
+   "title": "5V/5000A大功率电缆导线温升测试直流电源应用场景与方案",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/电力专用逆变电源技术参数并联运行要避开哪些坑-01-01",
+   "kw": "电力专用逆变电源技术参数：并联运行要避开哪些坑",
+   "title": "电力专用逆变电源技术参数：并联运行要避开哪些坑",
+   "at": "2027-01-01T11:26:16+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/0-18V-0-1500A-毫秒级脉冲电源-贵金属电镀专用-01-01-3",
+   "kw": "0-18V 0-1500A 毫秒级脉冲电源 贵金属电镀专用",
+   "title": "0-18V 0-1500A 毫秒级脉冲电源 贵金属电镀专用",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/微弧氧化整流电源-铝合金箱体表面处理-占空比连续可调-成套柜-01-01-3",
+   "kw": "微弧氧化整流电源 铝合金箱体表面处理 占空比连续可调 成套柜",
+   "title": "微弧氧化整流电源 铝合金箱体表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/新闻中心-第60页---济南能华机电设备有限公司-01-01-3",
+   "kw": "新闻中心 第60页 - 济南能华机电设备有限公司",
+   "title": "新闻中心 第60页 - 济南能华机电设备有限公司",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/装甲车辆外部起动电源批发扩容时机怎么判断--Nenghua-Power-01-01-3",
+   "kw": "装甲车辆外部起动电源批发：扩容时机怎么判断 | Nenghua Power",
+   "title": "装甲车辆外部起动电源批发：扩容时机怎么判断 | Nenghua Power",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/首饰电铸专用脉冲电镀电源-0-36V15000A-模块化-01-01-2",
+   "kw": "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
+   "title": "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/微弧氧化整流电源-铝合金箱体表面处理-占空比连续可调-成套柜-01-01-4",
+   "kw": "微弧氧化整流电源 铝合金箱体表面处理 占空比连续可调 成套柜",
+   "title": "微弧氧化整流电源 铝合金箱体表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/DC540V-风电变桨逆变电源-20kVA-插箱式-带旁路维护-01-01-2",
+   "kw": "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
+   "title": "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/装甲车辆外部起动电源批发扩容时机怎么判断--Nenghua-Power-01-01-4",
+   "kw": "装甲车辆外部起动电源批发：扩容时机怎么判断 | Nenghua Power",
+   "title": "装甲车辆外部起动电源批发：扩容时机怎么判断 | Nenghua Power",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/0-18V-0-1500A-毫秒级脉冲电源-贵金属电镀专用-01-01-4",
+   "kw": "0-18V 0-1500A 毫秒级脉冲电源 贵金属电镀专用",
+   "title": "0-18V 0-1500A 毫秒级脉冲电源 贵金属电镀专用",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/首饰电铸专用脉冲电镀电源-0-36V15000A-模块化-01-01-3",
+   "kw": "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
+   "title": "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
+   "at": "2027-01-01T11:26:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/22LA8TAJU",
+   "kw": "300kVA交流稳频稳压电源：预算和交期怎么平衡",
+   "title": "300kVA交流稳频稳压电源：预算和交期怎么平衡",
+   "at": "2027-01-01T11:26:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/2DW6V7S2N",
+   "kw": "IGBT微弧氧化电源 手机中框表面处理 电解着色工艺兼容 成套柜",
+   "title": "IGBT微弧氧化电源 手机中框表面处理 电解着色工艺兼容 成套柜",
+   "at": "2027-01-01T11:26:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/DPMJLWZYR",
+   "kw": "脉冲电镀电源 0-12V 0-12000A 高精度 铝型材氧化适用",
+   "title": "脉冲电镀电源 0-12V 0-12000A 高精度 铝型材氧化适用",
+   "at": "2027-01-01T11:26:19+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/94AC5R7A9",
+   "kw": "大功率微弧氧化电源 镁合金压铸氧化线 隔离变压器抗干扰 成套柜",
+   "title": "大功率微弧氧化电源 镁合金压铸氧化线 隔离变压器抗干扰 成套柜",
+   "at": "2027-01-01T11:26:19+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "dpaste",
+   "url": "https://dpaste.com/BUQQLP2ZG",
+   "kw": "0-100V 0-1000A 电解加工宽范围可调电解脉冲电源",
+   "title": "0-100V 0-1000A 电解加工宽范围可调电解脉冲电源",
+   "at": "2027-01-01T11:26:19+08:00",
+   "site": "main"
   }
  ],
  "platform_status": {
   "telegraph": {
    "ok": false,
-   "at": "2027-01-01T11:21:42+08:00",
+   "at": "2027-01-01T11:26:16+08:00",
    "err": "FLOOD_WAIT_9"
   },
   "graphorg": {
-   "ok": true,
-   "at": "2027-01-01T11:21:43+08:00"
+   "ok": false,
+   "at": "2027-01-01T11:26:18+08:00",
+   "err": "FLOOD_WAIT_9"
   },
   "glanote": {
    "ok": false,
@@ -2833,32 +3234,41 @@
   },
   "dpaste": {
    "ok": true,
-   "at": "2027-01-01T11:21:21+08:00"
+   "at": "2027-01-01T11:26:19+08:00"
   },
   "envs": {
    "ok": true,
-   "at": "2027-01-01T11:21:22+08:00"
+   "at": "2027-01-01T11:22:00+08:00"
   },
   "pasters": {
    "ok": true,
-   "at": "2027-01-01T11:21:38+08:00"
+   "at": "2027-01-01T11:22:14+08:00"
   },
   "cnet": {
    "ok": false,
-   "at": "2027-01-01T11:21:41+08:00",
-   "err": "c-net HTTP 403: Blacklisted"
+   "at": "2027-01-01T11:26:15+08:00",
+   "err": "HTTPSConnectionPool(host='paste.c-net.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='paste.c-net.org', port=443) at 0x7ff6299344d0>, 'Connectio"
   }
  },
  "pending": {
   "telegraph": [
    "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
    "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
+   "微弧氧化成套电源 电动工具外壳表面处理 工艺参数存储调用 成套柜",
+   "交流380V转直流240V整流电源柜应用于电解海水制氯装置供电：参数取值边界 | Nenghua Power",
+   "交流远程供电系统：输出频率与波形怎么定",
+   "DC-DC变换器哪家好：负载适配与余量",
+   "稳流稳压双闭环脉冲电源 250V/0-50A 适用电解加工",
+   "PCB电镀双脉冲电源 12V 0-300A 恒流输出可调"
+  ],
+  "graphorg": [
+   "新闻中心 第60页 - 济南能华机电设备有限公司",
+   "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
    "大功率微弧氧化电源 精密齿轮表面处理 双极性快速换向 成套柜",
    "逆变电源：输入窗口与切换时间",
    "DC-DC：选型与技术要点",
    "微弧氧化电源 汽车铝制零部件表面处理 高频IGBT逆变软开关 成套柜"
   ],
-  "graphorg": [],
   "glanote": [],
   "rentry": [],
   "dpaste": [],
