@@ -293,15 +293,31 @@ def publish_cnet(state, site, doc, platform):
     return u
 
 
+def publish_hastebin(state, site, doc, platform):
+    md = to_markdown(doc)
+    r = requests.post("https://hastebin.dev/documents", data=md.encode("utf-8"),
+                      headers={**UA, "Content-Type": "text/plain"}, timeout=30)
+    if r.status_code not in (200, 201):
+        raise RuntimeError("hastebin HTTP %s: %s" % (r.status_code, r.text[:120]))
+    try:
+        key = r.json().get("key")
+    except Exception:
+        key = None
+    if not key:
+        raise RuntimeError("hastebin no key: %s" % r.text[:120])
+    return "https://hastebin.dev/raw/" + key
+
+
 PLATFORMS = {
     "telegraph": publish_telegraph, "graphorg": publish_telegraph,
     "glanote": publish_glanote, "rentry": publish_rentry,
     "dpaste": publish_dpaste, "envs": publish_envs, "pasters": publish_pasters,
+    "hastebin": publish_hastebin,
     # paste.c-net.org 在 GitHub Actions 机房 IP 被 403 Blacklisted，改由云主机侧 cnet_publisher.py 发布
 }
 # 每轮各平台批量（telegraph/graphorg 为主体；glanote/rentry 受频率限制小批慢跑）
-ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5, "dpaste": 8, "envs": 8, "pasters": 8, "cnet": 8}
-COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 60, "graphorg": 60, "dpaste": 300, "envs": 300, "pasters": 300, "cnet": 300}
+ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5, "dpaste": 8, "envs": 8, "pasters": 8, "hastebin": 8, "cnet": 8}
+COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 60, "graphorg": 60, "dpaste": 300, "envs": 300, "pasters": 300, "hastebin": 300, "cnet": 300}
 
 
 def main():
