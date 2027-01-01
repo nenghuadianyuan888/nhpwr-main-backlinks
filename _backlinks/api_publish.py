@@ -296,7 +296,8 @@ def publish_cnet(state, site, doc, platform):
 PLATFORMS = {
     "telegraph": publish_telegraph, "graphorg": publish_telegraph,
     "glanote": publish_glanote, "rentry": publish_rentry,
-    "dpaste": publish_dpaste, "envs": publish_envs, "pasters": publish_pasters, "cnet": publish_cnet,
+    "dpaste": publish_dpaste, "envs": publish_envs, "pasters": publish_pasters,
+    # paste.c-net.org 在 GitHub Actions 机房 IP 被 403 Blacklisted，改由云主机侧 cnet_publisher.py 发布
 }
 # 每轮各平台批量（telegraph/graphorg 为主体；glanote/rentry 受频率限制小批慢跑）
 ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5, "dpaste": 8, "envs": 8, "pasters": 8, "cnet": 8}
