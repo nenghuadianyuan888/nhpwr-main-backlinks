@@ -34,6 +34,12 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 LOCK = threading.RLock()
 
 
+class FloodWait(RuntimeError):
+    def __init__(self, wait):
+        super().__init__("FLOOD_WAIT_%s" % wait)
+        self.wait = int(wait)
+
+
 def now():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
 
@@ -163,30 +169,24 @@ def get_account(state, platform, site):
 def publish_telegraph(state, site, doc, platform):
     api = "https://api.telegra.ph" if platform == "telegraph" else "https://api.graph.org"
     tok = get_account(state, platform, site)
-    for attempt in range(5):
-        r = requests.post(api + "/createPage", data={
-            "access_token": tok,
-            "title": doc["title"][:128],
-            "author_name": site["name"][:64],
-            "content": json.dumps(to_telegraph(doc), ensure_ascii=False),
-            "return_content": "true",
-        }, headers=UA, timeout=30)
-        try:
-            j = r.json()
-        except Exception:
-            raise RuntimeError("createPage HTTP %s: %s" % (r.status_code, r.text[:120]))
-        if j.get("ok"):
-            return j["result"]["url"]
-        s = str(j)
-        if "FLOOD_WAIT" in s:
-            m = re.search(r"FLOOD_WAIT_(\d+)", s)
-            w = int(m.group(1)) if m else 30
-            if attempt < 4:
-                time.sleep(min(w + 1, 120))
-                continue
-            raise RuntimeError("FLOOD_WAIT persistent %s" % w)
-        raise RuntimeError("createPage failed: %s" % s[:200])
-    raise RuntimeError("createPage failed")
+    r = requests.post(api + "/createPage", data={
+        "access_token": tok,
+        "title": doc["title"][:128],
+        "author_name": site["name"][:64],
+        "content": json.dumps(to_telegraph(doc), ensure_ascii=False),
+        "return_content": "true",
+    }, headers=UA, timeout=30)
+    try:
+        j = r.json()
+    except Exception:
+        raise RuntimeError("createPage HTTP %s: %s" % (r.status_code, r.text[:120]))
+    if j.get("ok"):
+        return j["result"]["url"]
+    s = str(j)
+    if "FLOOD_WAIT" in s:
+        m = re.search(r"FLOOD_WAIT_(\d+)", s)
+        raise FloodWait(int(m.group(1)) if m else 60)
+    raise RuntimeError("createPage failed: %s" % s[:200])
 
 
 def publish_glanote(state, site, doc, platform):
@@ -252,16 +252,15 @@ def publish_rentry(state, site, doc, platform):
 
 PLATFORMS = {"telegraph": publish_telegraph, "graphorg": publish_telegraph, "glanote": publish_glanote, "rentry": publish_rentry}
 # 每轮各平台批量（telegraph/graphorg 为主体；glanote/rentry 受频率限制小批慢跑）
-ROUND = {"telegraph": 40, "graphorg": 40, "glanote": 5, "rentry": 5}
+ROUND = {"telegraph": 16, "graphorg": 16, "glanote": 5, "rentry": 5}
 COOLDOWN = {"glanote": 3700, "rentry": 600, "telegraph": 0, "graphorg": 0}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", type=int, default=10000, help="每个平台的发布页数目标（per-platform）")
-    ap.add_argument("--per-platform", action="store_true", default=True, help="按平台独立目标（默认开启）")
     ap.add_argument("--budget-min", type=int, default=320, help="本次运行时间预算（分钟）")
-    ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--max-batches", type=int, default=0, help="调试用：最多跑多少轮（0=按预算/目标）")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -270,10 +269,11 @@ def main():
     pool = site["kw_pool"]
     state = load_state()
     published = state.setdefault("published", [])
+    pending = state.setdefault("pending", {})
     rnd = random.Random(int(time.time() // 300))
     deadline = time.time() + args.budget_min * 60
 
-    def count_platform(p):
+    def plat_count(p):
         return sum(1 for x in published if x.get("platform") == p)
 
     log("start site=main pool=%d published=%d per_platform_target=%d budget=%dm" % (len(pool), len(published), args.target, args.budget_min))
@@ -283,30 +283,32 @@ def main():
         print(to_markdown(doc))
         return 0
 
-    # 每个平台独立游标：按 pool 顺序取该平台尚未发布过的条目
     cursor = {p: 0 for p in PLATFORMS}
     next_ok = {p: 0.0 for p in PLATFORMS}
-    batches = 0
     done_keys = {(x.get("platform"), x.get("kw")) for x in published}
-
-    def plat_count(p):
-        return sum(1 for x in published if x.get("platform") == p)
+    batches = 0
 
     while time.time() < deadline and any(plat_count(p) < args.target for p in PLATFORMS):
         if args.max_batches and batches >= args.max_batches:
             break
         batches += 1
         progress = False
-
-        # 计算各平台本轮任务（独立游标跳过已发布条目；每个平台各自目标 args.target）
         jobs = {}
-        for p, fn in PLATFORMS.items():
-            if time.time() < next_ok[p]:
-                continue
-            if plat_count(p) >= args.target:
+        for p in PLATFORMS:
+            if time.time() < next_ok[p] or plat_count(p) >= args.target:
                 continue
             want = min(ROUND[p], args.target - plat_count(p))
             todo = []
+            # 先发上轮因 FLOOD_WAIT/限流退回 pending 的条目
+            pend = pending.get(p) or []
+            for kw in list(pend):
+                if len(todo) >= want:
+                    break
+                item = next((x for x in pool if x["kw"] == kw), None)
+                if item and (p, kw) not in done_keys:
+                    todo.append(item)
+            pend_left = [kw for kw in pend if kw not in {x["kw"] for x in todo}]
+            pending[p] = pend_left
             idx = cursor[p]
             while idx < len(pool) and len(todo) < want:
                 item = pool[idx]
@@ -319,11 +321,11 @@ def main():
                 jobs[p] = todo
 
         if not jobs:
-            # 所有平台游标到头
-            if all(cursor[p] >= len(pool) for p in PLATFORMS):
+            if all(cursor[p] >= len(pool) and not pending.get(p) for p in PLATFORMS):
                 log("pool exhausted for all platforms")
                 break
-            time.sleep(5)
+            waits = [next_ok[p] - time.time() for p in PLATFORMS if plat_count(p) < args.target]
+            time.sleep(max(2, min(20, min(waits) if waits else 5)))
             continue
 
         def do_one(p, item):
@@ -335,6 +337,8 @@ def main():
                 with LOCK:
                     published.append({"platform": p, "url": url, "kw": item["kw"], "title": doc["title"], "at": now(), "site": "main"})
                     done_keys.add((p, item["kw"]))
+                    if item["kw"] in (pending.get(p) or []):
+                        pending[p].remove(item["kw"])
                     state.setdefault("platform_status", {})[p] = {"ok": True, "at": now()}
                     progress = True
                     n = len(published)
@@ -344,13 +348,22 @@ def main():
                     save_state(state)
                     git_commit_state("seo(api-backlinks): main %d pages" % n_commit)
                 log("OK  %s #%d %s -> %s" % (p, n, doc["title"][:22], url))
+            except FloodWait as e:
+                with LOCK:
+                    next_ok[p] = time.time() + e.wait + 10
+                    if item["kw"] not in (pending.get(p) or []):
+                        pending.setdefault(p, []).append(item["kw"])
+                    state.setdefault("platform_status", {})[p] = {"ok": False, "at": now(), "err": "FLOOD_WAIT_%s" % e.wait}
+                log("FLOOD %s: wait %ss, pause platform" % (p, e.wait))
             except Exception as e:
                 msg = str(e)[:200]
                 log("ERR %s: %s" % (p, msg))
                 with LOCK:
                     state.setdefault("platform_status", {})[p] = {"ok": False, "at": now(), "err": msg}
-                if "RATE_LIMIT" in msg or "429" in msg or "FLOOD_WAIT persistent" in msg:
-                    next_ok[p] = time.time() + COOLDOWN[p]
+                    if "RATE_LIMIT" in msg or "429" in msg:
+                        next_ok[p] = time.time() + COOLDOWN[p]
+                    elif item["kw"] not in (pending.get(p) or []):
+                        pending.setdefault(p, []).append(item["kw"])
             finally:
                 save_state(state)
 
@@ -358,18 +371,20 @@ def main():
             workers = args.workers if p in ("telegraph", "graphorg") else 1
             with cf.ThreadPoolExecutor(max_workers=workers) as ex:
                 list(ex.map(lambda it: do_one(p, it), todo))
-            log("platform=%s round done, platform_count=%d total_published=%d" % (p, plat_count(p), len(published)))
+            log("platform=%s round done, platform_count=%d total_published=%d next_ok_in=%ds" % (
+                p, plat_count(p), len(published), max(0, int(next_ok[p] - time.time()))))
             if time.time() >= deadline:
                 break
 
         if not progress:
-            time.sleep(10)
+            time.sleep(3)
 
     save_state(state)
     by_p = {}
     for x in published:
         by_p[x.get("platform")] = by_p.get(x.get("platform"), 0) + 1
-    log("finished total=%d by_platform=%s batches=%d reached=%s" % (len(published), by_p, batches, {p: plat_count(p) >= args.target for p in PLATFORMS}))
+    log("finished total=%d by_platform=%s batches=%d reached=%s" % (
+        len(published), by_p, batches, {p: plat_count(p) >= args.target for p in PLATFORMS}))
     return 0
 
 
