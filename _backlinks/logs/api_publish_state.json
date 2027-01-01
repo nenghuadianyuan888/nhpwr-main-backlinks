@@ -9609,81 +9609,459 @@
    "title": "数控微弧氧化电源 高铁零部件表面处理 低纹波输出 成套柜",
    "at": "2027-01-01T12:42:37+08:00",
    "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/RMrEx",
+   "kw": "Telecom Inverters - Models & Datasheets | Nenghua Power",
+   "title": "Telecom Inverters - Models & Datasheets | Nenghua Power",
+   "at": "2027-01-01T12:42:42+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/cs1hP",
+   "kw": "电解脉冲电源 600V 0-50A 微秒级 电渗析适用",
+   "title": "电解脉冲电源 600V 0-50A 微秒级 电渗析适用",
+   "at": "2027-01-01T12:42:45+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/gW5Rz",
+   "kw": "微弧氧化电源 液压阀体表面处理 三段程序脉冲 成套柜",
+   "title": "微弧氧化电源 液压阀体表面处理 三段程序脉冲 成套柜",
+   "at": "2027-01-01T12:42:46+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/sw9mJ",
+   "kw": "48V 100A 风冷散热高频脉冲电源 有色金属电解精炼专用",
+   "title": "48V 100A 风冷散热高频脉冲电源 有色金属电解精炼专用",
+   "at": "2027-01-01T12:42:48+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/KsrNA",
+   "kw": "数控微弧氧化电源 兵器零部件表面处理 占空比连续可调 成套柜",
+   "title": "数控微弧氧化电源 兵器零部件表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-01T12:42:50+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/MQXBe",
+   "kw": "IGBT微弧氧化电源 铝型材表面处理 触摸屏PLC控制 成套柜",
+   "title": "IGBT微弧氧化电源 铝型材表面处理 触摸屏PLC控制 成套柜",
+   "at": "2027-01-01T12:42:55+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/220V直流逆变电源-2kVA-转交流380V三相四线-变电站直流屏-带RS485通信-01-01",
+   "kw": "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
+   "title": "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/数控微弧氧化电源-印刷辊筒表面处理-水冷风冷双冷却-成套柜-01-01",
+   "kw": "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
+   "title": "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/2000A110V-LED植物光合补光灯供电电源-01-01",
+   "kw": "2000A/110V LED植物光合补光灯供电电源",
+   "title": "2000A/110V LED植物光合补光灯供电电源",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/模块化微弧氧化电源-铝合金型材氧化线-恒流恒压恒功率-成套柜-01-01-2",
+   "kw": "模块化微弧氧化电源 铝合金型材氧化线 恒流恒压恒功率 成套柜",
+   "title": "模块化微弧氧化电源 铝合金型材氧化线 恒流恒压恒功率 成套柜",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/DC480V-工业直流母线逆变电源-30kVA-壁挂式-双路冗余-01-01",
+   "kw": "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
+   "title": "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/0-1000V-100A-高精度工业脉冲电源-半导体器件测试专用-01-01",
+   "kw": "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用",
+   "title": "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/微弧氧化专用电源-手机中框表面处理-频率连续可调-成套柜-01-01",
+   "kw": "微弧氧化专用电源 手机中框表面处理 频率连续可调 成套柜",
+   "title": "微弧氧化专用电源 手机中框表面处理 频率连续可调 成套柜",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源-01-01",
+   "kw": "1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源",
+   "title": "1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/程控脉冲电源-0-48V-100A-高效率-电化学实验适用-01-01",
+   "kw": "程控脉冲电源 0-48V 100A 高效率 电化学实验适用",
+   "title": "程控脉冲电源 0-48V 100A 高效率 电化学实验适用",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/Troubleshooting-DC-Remote-Power-Systems-faults-in-tunnel-lig-01-01",
+   "kw": "Troubleshooting DC Remote Power Systems faults in tunnel lighting",
+   "title": "Troubleshooting DC Remote Power Systems faults in tunnel lig",
+   "at": "2027-01-01T12:46:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/纳秒级大功率脉冲电源-120V150A-适用真空镀膜-01-01-2",
+   "kw": "纳秒级大功率脉冲电源 120V/150A 适用真空镀膜",
+   "title": "纳秒级大功率脉冲电源 120V/150A 适用真空镀膜",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/数控微弧氧化电源-印刷辊筒表面处理-水冷风冷双冷却-成套柜-01-01-2",
+   "kw": "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
+   "title": "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/DC480V-工业直流母线逆变电源-30kVA-壁挂式-双路冗余-01-01-2",
+   "kw": "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
+   "title": "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/2000A110V-LED植物光合补光灯供电电源-01-01-2",
+   "kw": "2000A/110V LED植物光合补光灯供电电源",
+   "title": "2000A/110V LED植物光合补光灯供电电源",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/220V直流逆变电源-2kVA-转交流380V三相四线-变电站直流屏-带RS485通信-01-01-2",
+   "kw": "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
+   "title": "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源-01-01-2",
+   "kw": "1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源",
+   "title": "1000V30A大功率脉冲频率可调直流脉冲电源500V100A方波单脉冲电源",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/0-1000V-100A-高精度工业脉冲电源-半导体器件测试专用-01-01-2",
+   "kw": "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用",
+   "title": "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/微弧氧化专用电源-手机中框表面处理-频率连续可调-成套柜-01-01-2",
+   "kw": "微弧氧化专用电源 手机中框表面处理 频率连续可调 成套柜",
+   "title": "微弧氧化专用电源 手机中框表面处理 频率连续可调 成套柜",
+   "at": "2027-01-01T12:46:59+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/大功率脉冲电源-30kV-005A-自动换向-高压击穿试验适用-01-01",
+   "kw": "大功率脉冲电源 30kV 0.05A 自动换向 高压击穿试验适用",
+   "title": "大功率脉冲电源 30kV 0.05A 自动换向 高压击穿试验适用",
+   "at": "2027-01-01T12:47:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/DC24V-农用机械逆变电源-4kVA-壁挂式-低噪声-01-01",
+   "kw": "DC24V 农用机械逆变电源 4kVA 壁挂式 低噪声",
+   "title": "DC24V 农用机械逆变电源 4kVA 壁挂式 低噪声",
+   "at": "2027-01-01T12:47:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/7068c2",
+   "kw": "脉冲电源 15kV 2A 模块化 加速器磁铁适用",
+   "title": "脉冲电源 15kV 2A 模块化 加速器磁铁适用",
+   "at": "2027-01-01T12:47:02+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/e18d77",
+   "kw": "150V 0-150A 触摸屏控制电解脉冲电源 电絮凝专用",
+   "title": "150V 0-150A 触摸屏控制电解脉冲电源 电絮凝专用",
+   "at": "2027-01-01T12:47:03+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/432311",
+   "kw": "模块化微弧氧化电源 摩托车轮毂表面处理 阳极氧化工艺兼容 成套柜",
+   "title": "模块化微弧氧化电源 摩托车轮毂表面处理 阳极氧化工艺兼容 成套柜",
+   "at": "2027-01-01T12:47:05+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/66a982",
+   "kw": "车载船载逆变电源选型：预算和交期怎么平衡",
+   "title": "车载船载逆变电源选型：预算和交期怎么平衡",
+   "at": "2027-01-01T12:47:06+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/91d64f",
+   "kw": "DC48V 微基站拉远逆变电源 4kVA 插箱式 高频开关",
+   "title": "DC48V 微基站拉远逆变电源 4kVA 插箱式 高频开关",
+   "at": "2027-01-01T12:47:08+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "rentry",
+   "url": "https://rentry.co/nhpwr-main-8815214",
+   "kw": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "title": "大功率微弧氧化电源 铝制炊具表面处理 RS485远程通讯 成套柜",
+   "at": "2027-01-01T12:47:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "rentry",
+   "url": "https://rentry.co/nhpwr-main-2501822",
+   "kw": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "title": "PCB电镀脉冲电源 48V 1000A 全桥拓扑可调",
+   "at": "2027-01-01T12:47:10+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/HukFmVwc.txt",
+   "kw": "微弧氧化成套电源 五金件表面处理 稳流精度1% 成套柜",
+   "title": "微弧氧化成套电源 五金件表面处理 稳流精度1% 成套柜",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/Z0Rodjng.txt",
+   "kw": "电解制氢电源：电流密度与槽压",
+   "title": "电解制氢电源：电流密度与槽压",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/obiC1qav.txt",
+   "kw": "交流380V转直流600V整流器应用于铁路机车地面测试：谐波与稳压要点 | Nenghua Power",
+   "title": "交流380V转直流600V整流器应用于铁路机车地面测试：谐波与稳压要点 | Nenghua Power",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/rv7MDoJd.txt",
+   "kw": "大功率微弧氧化电源 自行车车架表面处理 模块化并联扩容 成套柜",
+   "title": "大功率微弧氧化电源 自行车车架表面处理 模块化并联扩容 成套柜",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/vB8P6p67.txt",
+   "kw": "1kV500A紧凑型整流电源 汽轮发电机励磁专用",
+   "title": "1kV500A紧凑型整流电源 汽轮发电机励磁专用",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/VL7LMuug.txt",
+   "kw": "电力机车辅助供电辅助逆变电源 30kVA DC110V输入输入转交流380V三相四线 防护等级IP54",
+   "title": "电力机车辅助供电辅助逆变电源 30kVA DC110V输入输入转交流380V三相四线 防护等级IP54",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/zFFp0Zav.txt",
+   "kw": "高频开关脉冲恒流电源 300V/1000A 适用等离子体清洗",
+   "title": "高频开关脉冲恒流电源 300V/1000A 适用等离子体清洗",
+   "at": "2027-01-01T12:47:13+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "envs",
+   "url": "https://envs.sh/IRkRpyff.txt",
+   "kw": "可逆整流电源 起重电磁铁用 48V1500A",
+   "title": "可逆整流电源 起重电磁铁用 48V1500A",
+   "at": "2027-01-01T12:47:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/PS6bu",
+   "kw": "微弧氧化成套电源 铝合金型材氧化线 故障自诊断 成套柜",
+   "title": "微弧氧化成套电源 铝合金型材氧化线 故障自诊断 成套柜",
+   "at": "2027-01-01T12:47:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/99SBZ",
+   "kw": "250V150A大功率可调直流稳压电源充电桩充电电源测试电源应用场景与方案",
+   "title": "250V150A大功率可调直流稳压电源充电桩充电电源测试电源应用场景与方案",
+   "at": "2027-01-01T12:47:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/Ax2sA",
+   "kw": "DC600V 钻井平台逆变电源 6kVA 机架式 低噪声",
+   "title": "DC600V 钻井平台逆变电源 6kVA 机架式 低噪声",
+   "at": "2027-01-01T12:47:19+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/DxRtD",
+   "kw": "硬质阳极氧化脉冲电源：选型与技术要点",
+   "title": "硬质阳极氧化脉冲电源：选型与技术要点",
+   "at": "2027-01-01T12:47:20+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/EsBZI",
+   "kw": "智能微弧氧化电源 汽车铝制零部件表面处理 频率连续可调 成套柜",
+   "title": "智能微弧氧化电源 汽车铝制零部件表面处理 频率连续可调 成套柜",
+   "at": "2027-01-01T12:47:22+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/微弧氧化脉冲电源-铝制阀门表面处理-RS485远程通讯-成套柜-01-01",
+   "kw": "微弧氧化脉冲电源 铝制阀门表面处理 RS485远程通讯 成套柜",
+   "title": "微弧氧化脉冲电源 铝制阀门表面处理 RS485远程通讯 成套柜",
+   "at": "2027-01-01T12:51:28+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/DC24V-农用机械逆变电源-4kVA-壁挂式-低噪声-01-01-2",
+   "kw": "DC24V 农用机械逆变电源 4kVA 壁挂式 低噪声",
+   "title": "DC24V 农用机械逆变电源 4kVA 壁挂式 低噪声",
+   "at": "2027-01-01T12:51:28+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/IGBT微弧氧化电源-铝制散热器表面处理-低纹波输出-成套柜-01-01",
+   "kw": "IGBT微弧氧化电源 铝制散热器表面处理 低纹波输出 成套柜",
+   "title": "IGBT微弧氧化电源 铝制散热器表面处理 低纹波输出 成套柜",
+   "at": "2027-01-01T12:51:28+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/大功率脉冲电源-30kV-005A-自动换向-高压击穿试验适用-01-01-2",
+   "kw": "大功率脉冲电源 30kV 0.05A 自动换向 高压击穿试验适用",
+   "title": "大功率脉冲电源 30kV 0.05A 自动换向 高压击穿试验适用",
+   "at": "2027-01-01T12:51:28+08:00",
+   "site": "main"
   }
  ],
  "platform_status": {
   "telegraph": {
-   "ok": false,
-   "at": "2027-01-01T12:42:25+08:00",
-   "err": "FLOOD_WAIT_9"
+   "ok": true,
+   "at": "2027-01-01T12:51:28+08:00"
   },
   "graphorg": {
    "ok": false,
-   "at": "2027-01-01T12:42:26+08:00",
+   "at": "2027-01-01T12:47:00+08:00",
    "err": "FLOOD_WAIT_9"
   },
   "glanote": {
    "ok": true,
-   "at": "2027-01-01T12:42:34+08:00"
+   "at": "2027-01-01T12:47:08+08:00"
   },
   "rentry": {
    "ok": false,
-   "at": "2027-01-01T12:33:38+08:00",
+   "at": "2027-01-01T12:47:11+08:00",
    "err": "rentry failed json={'status': '429', 'content': 'Too many create requests, please slow down e051'} form={\"status\": \"429\", \"content\": \"Too many create requests, please slow down e051\"}"
   },
   "dpaste": {
    "ok": false,
-   "at": "2027-01-01T12:42:35+08:00",
+   "at": "2027-01-01T12:47:12+08:00",
    "err": "dpaste HTTP 400: Your IP address 51.8.190.172 has been blocked for violating the dpaste.com Terms of Service. IP will be unblocked after not connecting for 30 days. To contact s"
   },
   "envs": {
    "ok": true,
-   "at": "2027-01-01T12:42:37+08:00"
+   "at": "2027-01-01T12:47:14+08:00"
   },
   "pasters": {
    "ok": false,
-   "at": "2027-01-01T12:38:23+08:00",
+   "at": "2027-01-01T12:47:27+08:00",
    "err": "paste.rs HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>503 Service"
   },
   "cnet": {
    "ok": false,
-   "at": "2027-01-01T12:42:24+08:00",
-   "err": "HTTPSConnectionPool(host='paste.c-net.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='paste.c-net.org', port=443) at 0x7ff62a105b20>, 'Connectio"
+   "at": "2027-01-01T12:51:28+08:00",
+   "err": "HTTPSConnectionPool(host='paste.c-net.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='paste.c-net.org', port=443) at 0x7ff6298f7d70>, 'Connectio"
   }
  },
  "pending": {
   "telegraph": [
    "首饰电铸专用脉冲电镀电源 0-36V/15000A 模块化",
-   "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
-   "模块化微弧氧化电源 铝合金型材氧化线 恒流恒压恒功率 成套柜",
-   "2000A/110V LED植物光合补光灯供电电源",
-   "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
-   "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
-   "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
-   "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用"
+   "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护"
   ],
   "graphorg": [
    "新闻中心 第60页 - 济南能华机电设备有限公司",
-   "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护",
-   "纳秒级大功率脉冲电源 120V/150A 适用真空镀膜",
-   "2000A/110V LED植物光合补光灯供电电源",
-   "数控微弧氧化电源 印刷辊筒表面处理 水冷风冷双冷却 成套柜",
-   "DC480V 工业直流母线逆变电源 30kVA 壁挂式 双路冗余",
-   "220V直流逆变电源 2kVA 转交流380V三相四线 变电站直流屏 带RS485通信",
-   "0-1000V 100A 高精度工业脉冲电源 半导体器件测试专用"
+   "DC540V 风电变桨逆变电源 20kVA 插箱式 带旁路维护"
   ],
   "glanote": [],
   "rentry": [],
-  "dpaste": [
-   "高频微弧氧化电源 精密齿轮表面处理 双极性脉冲输出 成套柜",
-   "等离子体刻蚀用恒压输出大功率脉冲电源 120V 80A",
-   "电渗析高电压输出脉冲电源 800V 0-30A",
-   "0-12V 0-1500A 触摸屏控制智能脉冲电源 电泳沉积专用",
-   "半导体电镀脉冲电源余量设计：余量设计的分寸",
-   "Telecom Inverters - Models & Datasheets | Nenghua Power",
-   "电解脉冲电源 600V 0-50A 微秒级 电渗析适用",
-   "微弧氧化电源 液压阀体表面处理 三段程序脉冲 成套柜"
-  ],
+  "dpaste": [],
   "envs": [],
   "pasters": [],
   "cnet": []
