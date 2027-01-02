@@ -263609,6 +263609,406 @@
    "title": "高压击穿试验多段程序脉冲电源 0-2000V 2A",
    "at": "2027-01-02T11:46:45+08:00",
    "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/5wAse",
+   "kw": "6V 20000A 低纹波双脉冲电源 铝型材氧化专用",
+   "title": "6V 20000A 低纹波双脉冲电源 铝型材氧化专用",
+   "at": "2027-01-02T11:46:50+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/b6hjU",
+   "kw": "航空地面舰载装备电源：并联扩容要留什么",
+   "title": "航空地面舰载装备电源：并联扩容要留什么",
+   "at": "2027-01-02T11:46:52+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/HATE9",
+   "kw": "等离子体清洗用高频开关高压脉冲电源 0-400V 0-300A",
+   "title": "等离子体清洗用高频开关高压脉冲电源 0-400V 0-300A",
+   "at": "2027-01-02T11:46:53+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/9OpQ8",
+   "kw": "微弧氧化电解电源 镁合金笔记本外壳表面处理 过流过压过热保护 成套柜",
+   "title": "微弧氧化电解电源 镁合金笔记本外壳表面处理 过流过压过热保护 成套柜",
+   "at": "2027-01-02T11:47:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/1OV1s",
+   "kw": "High-Voltage DC Power Supplies - Models & Datasheets | Nenghua Power",
+   "title": "High-Voltage DC Power Supplies - Models & Datasheets | Nengh",
+   "at": "2027-01-02T11:47:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/W4Ky4",
+   "kw": "Marine Charging Equipment - Solutions & Projects | Nenghua Power",
+   "title": "Marine Charging Equipment - Solutions & Projects | Nenghua P",
+   "at": "2027-01-02T11:47:22+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/OVb3B",
+   "kw": "交流稳频稳压电源哪家好：带非线性负载的余量怎么留 | Nenghua Power",
+   "title": "交流稳频稳压电源哪家好：带非线性负载的余量怎么留 | Nenghua Power",
+   "at": "2027-01-02T11:47:26+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/XVvfg",
+   "kw": "高速公路监控直流远程供电：8km 情报板的供电距离怎么定",
+   "title": "高速公路监控直流远程供电：8km 情报板的供电距离怎么定",
+   "at": "2027-01-02T11:47:34+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/mQYmt",
+   "kw": "电池脉冲充电脉冲开关电源 120V 30A 稳流稳压双闭环可调",
+   "title": "电池脉冲充电脉冲开关电源 120V 30A 稳流稳压双闭环可调",
+   "at": "2027-01-02T11:47:38+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/h26E8",
+   "kw": "高效率可编程脉冲电源 15V/500A 适用电池化成",
+   "title": "高效率可编程脉冲电源 15V/500A 适用电池化成",
+   "at": "2027-01-02T11:47:43+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/SQQeE",
+   "kw": "军工测试专用脉冲恒流电源 0-5kV/0-2A 宽范围可调",
+   "title": "军工测试专用脉冲恒流电源 0-5kV/0-2A 宽范围可调",
+   "at": "2027-01-02T11:47:50+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/N4d7k",
+   "kw": "模块化微弧氧化电源 摩托车轮毂表面处理 故障自诊断 成套柜",
+   "title": "模块化微弧氧化电源 摩托车轮毂表面处理 故障自诊断 成套柜",
+   "at": "2027-01-02T11:47:52+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "rentry",
+   "url": "https://rentry.co/nhpwr-main-1787397",
+   "kw": "线损偏高？4公里远程供电的直流远供方案怎么算",
+   "title": "线损偏高？4公里远程供电的直流远供方案怎么算",
+   "at": "2027-01-02T11:47:55+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "rentry",
+   "url": "https://rentry.co/nhpwr-main-3835790",
+   "kw": "电压波动大造成水位监测站掉线，500米远供改造前后对比",
+   "title": "电压波动大造成水位监测站掉线，500米远供改造前后对比",
+   "at": "2027-01-02T11:47:57+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/lpinY",
+   "kw": "塑料电镀脉冲电源谐波治理：谐波来源与治理方案",
+   "title": "塑料电镀脉冲电源谐波治理：谐波来源与治理方案",
+   "at": "2027-01-02T11:48:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/PsPhf",
+   "kw": "加速器磁铁专用高压脉冲电源 0-50kV/0.2A 恒压输出",
+   "title": "加速器磁铁专用高压脉冲电源 0-50kV/0.2A 恒压输出",
+   "at": "2027-01-02T11:48:22+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/yaVe6",
+   "kw": "微弧氧化电解电源 3C金属外壳表面处理 占空比连续可调 成套柜",
+   "title": "微弧氧化电解电源 3C金属外壳表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-02T11:48:27+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/kh1QB",
+   "kw": "12V 10000A 电镀生产线大电流输出双脉冲电源",
+   "title": "12V 10000A 电镀生产线大电流输出双脉冲电源",
+   "at": "2027-01-02T11:48:28+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/GkWMB",
+   "kw": "万安级大电流整流电源：选型与技术要点",
+   "title": "万安级大电流整流电源：选型与技术要点",
+   "at": "2027-01-02T11:48:34+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/PSPTI",
+   "kw": "数据中心后备电源高频逆变电源 20kVA 220V直流输入转AC220V/380V双输出 带RS485通信",
+   "title": "数据中心后备电源高频逆变电源 20kVA 220V直流输入转AC220V/380V双输出 带RS485通信",
+   "at": "2027-01-02T11:48:36+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/7jnrm",
+   "kw": "微弧氧化脉冲电源 铝制炊具表面处理 正负脉冲独立可调 成套柜",
+   "title": "微弧氧化脉冲电源 铝制炊具表面处理 正负脉冲独立可调 成套柜",
+   "at": "2027-01-02T11:48:37+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/gwPWE",
+   "kw": "千安级大电流整流电源：选型与技术要点",
+   "title": "千安级大电流整流电源：选型与技术要点",
+   "at": "2027-01-02T11:48:50+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/q4kJL",
+   "kw": "电容充电高精度高压脉冲电源 15kV 1A",
+   "title": "电容充电高精度高压脉冲电源 15kV 1A",
+   "at": "2027-01-02T11:48:58+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/KGgJk",
+   "kw": "车载船载逆变电源价格：旧设备怎么替换",
+   "title": "车载船载逆变电源价格：旧设备怎么替换",
+   "at": "2027-01-02T11:49:02+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/MjZcf",
+   "kw": "等离子电解氧化电源 3C金属外壳表面处理 正负脉冲比1:1可调 成套柜",
+   "title": "等离子电解氧化电源 3C金属外壳表面处理 正负脉冲比1:1可调 成套柜",
+   "at": "2027-01-02T11:49:03+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/C7eaS",
+   "kw": "0-36V 5000A 多段程序脉冲电源 电铸成型专用",
+   "title": "0-36V 5000A 多段程序脉冲电源 电铸成型专用",
+   "at": "2027-01-02T11:49:24+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/U52BI",
+   "kw": "模块化微弧氧化电源 电动工具外壳表面处理 正负脉冲独立可调 成套柜",
+   "title": "模块化微弧氧化电源 电动工具外壳表面处理 正负脉冲独立可调 成套柜",
+   "at": "2027-01-02T11:49:31+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/8Kzpf",
+   "kw": "15V800A自动正反向可编程直流稳压电源12V可换相硬硌电镀整流器",
+   "title": "15V800A自动正反向可编程直流稳压电源12V可换相硬硌电镀整流器",
+   "at": "2027-01-02T11:49:32+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/TLtvp",
+   "kw": "等离子电解氧化电源 铝制扬声器外壳表面处理 一键启动操作 成套柜",
+   "title": "等离子电解氧化电源 铝制扬声器外壳表面处理 一键启动操作 成套柜",
+   "at": "2027-01-02T11:49:34+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/Lzmc7",
+   "kw": "多端口能量路由器技术参数：电池侧电流怎么核",
+   "title": "多端口能量路由器技术参数：电池侧电流怎么核",
+   "at": "2027-01-02T11:49:35+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/RgP8X",
+   "kw": "DC800V 电动重卡逆变电源 63kVA 插箱式 纯正弦波",
+   "title": "DC800V 电动重卡逆变电源 63kVA 插箱式 纯正弦波",
+   "at": "2027-01-02T11:50:00+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/g2xbe",
+   "kw": "公路隧道远距离供电设备哪家好：洞口监控项目怎么评估制造与交付能力",
+   "title": "公路隧道远距离供电设备哪家好：洞口监控项目怎么评估制造与交付能力",
+   "at": "2027-01-02T11:50:03+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/amqti",
+   "kw": "300V/400A大功率可编程直流老化测试电源",
+   "title": "300V/400A大功率可编程直流老化测试电源",
+   "at": "2027-01-02T11:50:08+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/eLQSr",
+   "kw": "高精度恒流电源选型：现场改造要动哪些部分",
+   "title": "高精度恒流电源选型：现场改造要动哪些部分",
+   "at": "2027-01-02T11:50:09+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/sp436",
+   "kw": "全封闭防腐整流电源 晶体生长用 30V1000A",
+   "title": "全封闭防腐整流电源 晶体生长用 30V1000A",
+   "at": "2027-01-02T11:50:11+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/ua1BA",
+   "kw": "微弧氧化成套电源 轨道交通部件表面处理 正负双电源独立调节 成套柜",
+   "title": "微弧氧化成套电源 轨道交通部件表面处理 正负双电源独立调节 成套柜",
+   "at": "2027-01-02T11:50:15+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/Hn7Mu",
+   "kw": "锌镍合金电镀脉冲电源占空比设置：占空比怎么设、怎么校核",
+   "title": "锌镍合金电镀脉冲电源占空比设置：占空比怎么设、怎么校核",
+   "at": "2027-01-02T11:50:18+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/6Ng80",
+   "kw": "DC48V 户用光伏逆变电源 3kVA 一体化电源柜 高频开关",
+   "title": "DC48V 户用光伏逆变电源 3kVA 一体化电源柜 高频开关",
+   "at": "2027-01-02T11:50:54+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/tZC9W",
+   "kw": "真空镀膜专用双极性脉冲电源 100V/0-1500A 软开关",
+   "title": "真空镀膜专用双极性脉冲电源 100V/0-1500A 软开关",
+   "at": "2027-01-02T11:50:56+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/8ebXa",
+   "kw": "12V/50A高品质精密电镀整流器",
+   "title": "12V/50A高品质精密电镀整流器",
+   "at": "2027-01-02T11:50:57+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/dyCpb",
+   "kw": "首饰电铸用IGBT逆变高频脉冲电源 24V 20000A",
+   "title": "首饰电铸用IGBT逆变高频脉冲电源 24V 20000A",
+   "at": "2027-01-02T11:51:11+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/FWYre",
+   "kw": "海水淡化远程控制高频脉冲电源 200V 200A",
+   "title": "海水淡化远程控制高频脉冲电源 200V 200A",
+   "at": "2027-01-02T11:51:12+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/nidSm",
+   "kw": "交流380V转直流450V工业整流电源应用于电池模组挤压试验台：整流方案怎么定 | Nenghua Power",
+   "title": "交流380V转直流450V工业整流电源应用于电池模组挤压试验台：整流方案怎么定 | Nenghua Power",
+   "at": "2027-01-02T11:51:14+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/SwrKu",
+   "kw": "DC540V 风电变桨逆变电源 15kVA 壁挂式 工频隔离",
+   "title": "DC540V 风电变桨逆变电源 15kVA 壁挂式 工频隔离",
+   "at": "2027-01-02T11:51:17+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/pAIV1",
+   "kw": "IGBT微弧氧化电源 印刷辊筒表面处理 双极性脉冲输出 成套柜",
+   "title": "IGBT微弧氧化电源 印刷辊筒表面处理 双极性脉冲输出 成套柜",
+   "at": "2027-01-02T11:51:19+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/xZd1n",
+   "kw": "微弧氧化专用电源 五金件表面处理 低纹波输出 成套柜",
+   "title": "微弧氧化专用电源 五金件表面处理 低纹波输出 成套柜",
+   "at": "2027-01-02T11:51:28+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/E4VWE",
+   "kw": "110V直流输入输出AC220V/380V双路高频逆变电源 10kVA 铁路客车照明空调 宽温工作",
+   "title": "110V直流输入输出AC220V/380V双路高频逆变电源 10kVA 铁路客车照明空调 宽温工作",
+   "at": "2027-01-02T11:51:30+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/Zk7vw",
+   "kw": "金属着色双极性脉冲电源 0-12V 3000A 恒压输出可调",
+   "title": "金属着色双极性脉冲电源 0-12V 3000A 恒压输出可调",
+   "at": "2027-01-02T11:51:38+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/vTFt5",
+   "kw": "双极性微弧氧化电源 镁合金笔记本外壳表面处理 占空比连续可调 成套柜",
+   "title": "双极性微弧氧化电源 镁合金笔记本外壳表面处理 占空比连续可调 成套柜",
+   "at": "2027-01-02T11:52:01+08:00",
+   "site": "main"
+  },
+  {
+   "platform": "pasters",
+   "url": "https://paste.rs/FQt0H",
+   "kw": "IGBT微弧氧化电源 铝制散热器表面处理 一键启动操作 成套柜",
+   "title": "IGBT微弧氧化电源 铝制散热器表面处理 一键启动操作 成套柜",
+   "at": "2027-01-02T11:52:05+08:00",
+   "site": "main"
   }
  ],
  "platform_status": {
@@ -263624,17 +264024,17 @@
   },
   "glanote": {
    "ok": false,
-   "at": "2027-01-02T11:46:28+08:00",
+   "at": "2027-01-02T11:51:43+08:00",
    "err": "glanote HTTP 500: {\"error\":\"internal server error\"}"
   },
   "rentry": {
    "ok": false,
-   "at": "2027-01-02T11:37:22+08:00",
+   "at": "2027-01-02T11:47:59+08:00",
    "err": "rentry failed json={'status': '429', 'content': 'Too many create requests, please slow down e051'} form={\"status\": \"429\", \"content\": \"Too many create requests, please slow down e051\"}"
   },
   "dpaste": {
    "ok": false,
-   "at": "2027-01-02T11:46:40+08:00",
+   "at": "2027-01-02T11:51:56+08:00",
    "err": "dpaste HTTP 400: Your IP address 3.42.157.64 has been blocked for violating the dpaste.com Terms of Service. IP will be unblocked after not connecting for 7 days. To contact sup"
   },
   "envs": {
@@ -263643,7 +264043,7 @@
   },
   "pasters": {
    "ok": true,
-   "at": "2027-01-02T11:46:45+08:00"
+   "at": "2027-01-02T11:52:05+08:00"
   },
   "cnet": {
    "ok": false,
@@ -263652,7 +264052,7 @@
   },
   "hastebin": {
    "ok": false,
-   "at": "2027-01-02T11:43:02+08:00",
+   "at": "2027-01-02T11:49:40+08:00",
    "err": "hastebin HTTP 429: Rate limit exceded."
   }
  },
