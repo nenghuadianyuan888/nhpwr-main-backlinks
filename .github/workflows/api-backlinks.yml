@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "每个平台各自的发布页数目标（telegraph/graphorg/glanote/rentry 各 10000）"
+        description: "每个平台各自的发布页数目标（telegraph/graphorg/glanote/rentry 各 10300（累计目标约 5 万条增量））"
         required: false
-        default: "10000"
+        default: "10300"
       budget_min:
         description: "单次运行时间预算（分钟，建议 ≤320）"
         required: false
@@ -55,7 +55,7 @@ jobs:
 
       - name: Publish continuously
         env:
-          TARGET: ${{ github.event.inputs.target || '10000' }}
+          TARGET: ${{ github.event.inputs.target || '10300' }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '300' }}
           WORKERS: ${{ github.event.inputs.workers || '6' }}
           MAX_BATCHES: ${{ github.event.inputs.max_batches || '0' }}
